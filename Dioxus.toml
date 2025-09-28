@@ -1,0 +1,17 @@
+[application]
+name = "dv"
+default_platform = "desktop"
+asset_dir = "assets"
+
+[web.app]
+title = "dv"
+
+[desktop.app]
+window_title = "dv"
+window_resizable = true
+window_width = 1200
+window_height = 800
+
+[bundle]
+identifier = "ai.dv.app"
+publisher = "dv"
